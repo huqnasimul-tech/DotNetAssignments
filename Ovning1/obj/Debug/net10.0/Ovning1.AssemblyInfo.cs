@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ovning1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1fdbbad58626836e6de1a83bcc0c74a41f7288b4")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ovning1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ovning1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

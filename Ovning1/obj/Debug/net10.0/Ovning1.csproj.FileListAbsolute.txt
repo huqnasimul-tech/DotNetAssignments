@@ -12,3 +12,4 @@ C:\projects\DotNetAssignments\Ovning1\obj\Debug\net10.0\refint\Ovning1.dll
 C:\projects\DotNetAssignments\Ovning1\obj\Debug\net10.0\Ovning1.pdb
 C:\projects\DotNetAssignments\Ovning1\obj\Debug\net10.0\Ovning1.genruntimeconfig.cache
 C:\projects\DotNetAssignments\Ovning1\obj\Debug\net10.0\ref\Ovning1.dll
+C:\projects\DotNetAssignments\Ovning1\obj\Debug\net10.0\Ovning1.sourcelink.json
