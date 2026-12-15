@@ -1,0 +1,14 @@
+C:\projects\DotNetAssignments\Ovning1\bin\Debug\net10.0\Ovning1.exe
+C:\projects\DotNetAssignments\Ovning1\bin\Debug\net10.0\Ovning1.deps.json
+C:\projects\DotNetAssignments\Ovning1\bin\Debug\net10.0\Ovning1.runtimeconfig.json
+C:\projects\DotNetAssignments\Ovning1\bin\Debug\net10.0\Ovning1.dll
+C:\projects\DotNetAssignments\Ovning1\bin\Debug\net10.0\Ovning1.pdb
+C:\projects\DotNetAssignments\Ovning1\obj\Debug\net10.0\Ovning1.GeneratedMSBuildEditorConfig.editorconfig
+C:\projects\DotNetAssignments\Ovning1\obj\Debug\net10.0\Ovning1.AssemblyInfoInputs.cache
+C:\projects\DotNetAssignments\Ovning1\obj\Debug\net10.0\Ovning1.AssemblyInfo.cs
+C:\projects\DotNetAssignments\Ovning1\obj\Debug\net10.0\Ovning1.csproj.CoreCompileInputs.cache
+C:\projects\DotNetAssignments\Ovning1\obj\Debug\net10.0\Ovning1.dll
+C:\projects\DotNetAssignments\Ovning1\obj\Debug\net10.0\refint\Ovning1.dll
+C:\projects\DotNetAssignments\Ovning1\obj\Debug\net10.0\Ovning1.pdb
+C:\projects\DotNetAssignments\Ovning1\obj\Debug\net10.0\Ovning1.genruntimeconfig.cache
+C:\projects\DotNetAssignments\Ovning1\obj\Debug\net10.0\ref\Ovning1.dll
